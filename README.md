@@ -1,1 +1,1 @@
-# Time-varying-Mixture-EKC-
+# Time-varying-Mixture-EKC
